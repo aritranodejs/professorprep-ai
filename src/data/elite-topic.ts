@@ -1,4 +1,4 @@
-import type { Topic, CodeExample, MCQ, Difficulty } from '@/types/content'
+import type { Topic, CodeExample, Difficulty } from '@/types/content'
 
 type Def = [string, string]
 type IQ = [string, string, Difficulty?]

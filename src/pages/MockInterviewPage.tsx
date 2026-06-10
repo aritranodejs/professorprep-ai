@@ -57,7 +57,7 @@ export function MockInterviewPage() {
           </div>
 
           <Card>
-            <Badge variant={q.difficulty || 'medium'} className="mb-3">{q.subject} · {q.difficulty}</Badge>
+            <Badge variant={q.difficulty ?? 'medium'} className="mb-3">{q.subject} · {q.difficulty ?? 'medium'}</Badge>
             <p className="font-medium text-lg leading-relaxed">{q.question}</p>
 
             {showAnswer ? (

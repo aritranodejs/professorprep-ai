@@ -1,4 +1,4 @@
-import type { Subject, SearchResult, CodingProblem } from '@/types/content'
+import type { Subject, SearchResult, CodingProblem, Difficulty } from '@/types/content'
 import { cProgramming } from './subjects/c-programming'
 import { java } from './subjects/java'
 import { oop } from './subjects/oop'
@@ -132,7 +132,7 @@ export function getImportantQuestions(): SearchResult[] {
 }
 
 export function getAllInterviewQuestions() {
-  const all: { question: string; answer: string; difficulty?: string; subject: string }[] = []
+  const all: { question: string; answer: string; difficulty?: Difficulty; subject: string }[] = []
   for (const subject of subjects) {
     for (const topic of subject.topics) {
       for (const iq of topic.interviewQuestions) {

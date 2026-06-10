@@ -30,7 +30,7 @@ export function DashboardPage() {
         <Card>
           <BookOpen size={20} className="text-[var(--color-primary)] mb-2" />
           <p className="text-2xl font-bold">{completed.length}</p>
-          <p className="text-xs text-[var(--color-muted-foreground)]">Topics Completed</p>
+          <p className="text-xs text-[var(--color-muted-foreground)]">Topics Completed · {bookmarks.length} bookmarked</p>
         </Card>
         <Card>
           <Flame size={20} className="text-[var(--color-primary)] mb-2" />
